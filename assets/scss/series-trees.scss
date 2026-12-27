@@ -110,6 +110,10 @@ body {
       display: none;
     }
   }
+  &__introduction {
+    font-size: 1.25em;
+    margin-block: 8rem;
+  }
   &__section {
     position: relative;
     overflow: hidden;

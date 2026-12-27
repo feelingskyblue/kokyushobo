@@ -380,15 +380,16 @@ a:hover {
   border: none;
   border-radius: 0.5rem;
   transition: all 0.4s ease;
+  line-height: 1.5;
 }
 .btn--small {
   padding: 0 1.5em;
   height: 4rem;
 }
 .btn--medium {
-  padding: 0 1.5em;
+  padding: 0.5rem 1.5em;
   min-width: 24rem;
-  height: 4rem;
+  min-height: 4rem;
 }
 @media (max-width: 767px) {
   .btn--medium {

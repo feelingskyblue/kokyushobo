@@ -106,6 +106,10 @@ body .footer {
 .trees-special__content .book-info__aside {
   display: none;
 }
+.trees-special__introduction {
+  font-size: 1.25em;
+  margin-block: 8rem;
+}
 .trees-special__section {
   position: relative;
   overflow: hidden;
