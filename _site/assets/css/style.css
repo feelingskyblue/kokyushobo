@@ -2764,9 +2764,21 @@ body.novelPage:not(.is-loaded) .novel {
   max-height: 38em;
   margin-inline: auto;
 }
-[data-text-layout=vertical] body.novelPage .novel .novel__header a, [data-text-layout=vertical] body.novelPage .novel .novel__body a, [data-text-layout=vertical] body.novelPage .novel .novel__footer a {
+[data-text-layout=vertical] body.novelPage .novel .novel__header a:not(.btn), [data-text-layout=vertical] body.novelPage .novel .novel__body a:not(.btn), [data-text-layout=vertical] body.novelPage .novel .novel__footer a:not(.btn) {
   border: none;
   color: var(--keyColor);
+}
+[data-text-layout=vertical] body.novelPage .novel .novel__header .list__flex, [data-text-layout=vertical] body.novelPage .novel .novel__body .list__flex, [data-text-layout=vertical] body.novelPage .novel .novel__footer .list__flex {
+  gap: 1rem;
+  flex-direction: row;
+}
+[data-text-layout=vertical] body.novelPage .novel .novel__header .list__flex li:not(:last-child), [data-text-layout=vertical] body.novelPage .novel .novel__body .list__flex li:not(:last-child), [data-text-layout=vertical] body.novelPage .novel .novel__footer .list__flex li:not(:last-child) {
+  margin: 0;
+}
+[data-text-layout=vertical] body.novelPage .novel .novel__header .list__flex .btn, [data-text-layout=vertical] body.novelPage .novel .novel__body .list__flex .btn, [data-text-layout=vertical] body.novelPage .novel .novel__footer .list__flex .btn {
+  min-width: 5rem;
+  min-height: 20rem;
+  padding: 0;
 }
 [data-text-layout=vertical] body.novelPage .novel .novel__form {
   text-align: right;
